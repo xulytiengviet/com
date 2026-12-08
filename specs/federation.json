@@ -1,0 +1,38 @@
+{
+  "schema": "com.federation/1",
+  "roles": {
+    "com": "Vcorn/CVNSS4.0 data and feature authority",
+    "TinyKk": "LLS leader and teacher",
+    "ViNano": "generative student architecture and runtime"
+  },
+  "frozen": {
+    "source_tinykk": "9d9cb1df4842d84655d41ea3ca54744d6f636048",
+    "source_vinano": "6bf93ad76a6084265e0fab7c1ebd33e5633f3493",
+    "git_blobs": {
+      "linguistic.py": "78f364cb8e5555f2105f3d90892d314cdfe9a722",
+      "core_contract.py": "3c1ab780add302318528b81040a5ca3ae0173a02",
+      "cvnss_rules.v1.json": "a35a1fa5e1c9a5b4ce51e740eaa3b5e7f46474e9"
+    },
+    "feature_schema": "tinykk.structured/2",
+    "mapping_sha256": "db5f17e4733d1bdd7ad8fe1adb061c6fb31090cd3a101487a392e5f6fde53503",
+    "converter_sha256": "8137cdf0949444f5e7cec215befc9391d768701c9dafc5f93adcf3d0e58ba708",
+    "sizes": [
+      26,
+      174,
+      8,
+      23363
+    ]
+  },
+  "corpus": {
+    "repo": "Vcorplus",
+    "commit": "3396ce719fcc26e56eb238523d07c8bd0659d2ce",
+    "manifest_sha256": "50a66f01521b5384aae5275b1fb32f87d9b7ea3fd5278d2df4f0a38a2d9a0bf5"
+  },
+  "interfaces": {
+    "text": "com.cqn/1",
+    "teacher": "com.teacher-candidates/1",
+    "database": "com.core/1",
+    "token_ids": "nonportable",
+    "weights": "nonportable"
+  }
+}

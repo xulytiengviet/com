@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "com-vietnamese-core"
+version = "0.1.1"
+requires-python = ">=3.10"
+[tool.setuptools.packages.find]
+include = ["com*"]
+[tool.setuptools.package-data]
+com = ["*.cjs"]
+"com.linguistic_core" = ["cvnss_rules.v1.json","LICENSE"]

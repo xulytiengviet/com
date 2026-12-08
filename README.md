@@ -18,3 +18,6 @@ Upstream Gạo: pinned source [653c19f](https://github.com/tamnd/gao/tree/653c19
 TriNet alphabet follows `abcdefghijklmnopqrstuvwxyz `, but Cơm's CVSS byte codec is not TriNet's CQN tokenizer. Converter is SHA-pinned and not published. Preserve original text because conversion is not bijective.
 KokaKola [kk/v0.2](https://github.com/xulytiengviet/kokakola/tree/kk/v0.2) and [Koka](https://github.com/koka-lang/koka) can consume exported JSONL; no compiled native binding yet. Rust/Haskell reference kernels are not a BitNet runtime. [BitNet](https://github.com/microsoft/BitNet) requires separately trained compatible weights, tokenizer and GGUF conversion.
 Seed is 40 authored synthetic examples, not linguistic gold. Exact dedup, deterministic group split, train-only counts; near-duplicate and contamination audit, language experts, large-corpus run, PII review and signing remain mandatory for GOLD. Build uses in-memory counts; not production-scale. The local downloadable kit includes the prebuilt SQLite database, while this public tree excludes the private converter and local database. MIT for new code; upstream notices retained.
+
+## Federation v0.1.1
+See [shared contract](docs/FEDERATION.md) and [machine-readable specification](specs/federation.json). Cơm is data authority, TinyKk LLS, ViNano architecture. Existing database ABI stays unchanged.
