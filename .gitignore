@@ -1,0 +1,5 @@
+private/
+*.db
+*.db.tmp
+__pycache__/
+rust/target/

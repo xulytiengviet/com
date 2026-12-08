@@ -1,0 +1,4 @@
+# com.core/1
+Frozen candidates: source converter hash, Unicode originals and NFC views, CVN/CVSS canonical and ambiguity, alphabet order a-z then space, 3 balanced trits per core symbol. Byte fallback 27..282. Never assume canonical decoding is lossless. Separate codec from trainable parameters. Ring position feature is (id+p) mod 27, reversible with -p; it is not a trained recurrent network.
+Data snapshots contain manifest, source, license evidence, split, original, normalized, ids; read-only SDK. Model counts learned only on train. Public seed is synthetic, not GOLD.
+GOLD promotion gates: verified rights, PII review, language and native expert review, exact and near dedup, group closure and evaluation contamination checks, published metrics and signed versioned manifest. No numerical performance claim until external evaluation.
