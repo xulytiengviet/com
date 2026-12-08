@@ -1,0 +1,4 @@
+# Reproducible three-repo reference
+Use `python scripts/replicate.py ../cvnss-reference --fetch` from this Cơm revision. Explicit clone only; refuses dirty or wrong-commit checkouts. Add `--distill-smoke` if Torch is installed. The lock intentionally pins Cơm's earlier core revision, not itself. It preserves the existing immutable TinyKk ecosystem v1.0.0 as a parent architecture contract.
+
+Replication for a new application: (1) choose verified data and splits from Cơm/Vcorplus, (2) use TinyKk's existing audited lattice and checkpoint to create finite-candidate teacher records from train only, (3) retokenize text with ViNano and run supervised and candidate distillation, (4) export student-native VNN1; never rename it GGUF, (5) record hashes, context, tokenizer, seed, training budget and independent eval. Do not run synthetic fixtures as if genuine model distillation. This lock has no trained artifact hashes because the cross-repo run has not been performed.

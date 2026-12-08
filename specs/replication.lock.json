@@ -1,0 +1,43 @@
+{
+  "schema": "com.replication/1",
+  "status": "engineering-candidate-not-trained-model",
+  "repositories": [
+    {
+      "name": "com",
+      "url": "https://github.com/xulytiengviet/com.git",
+      "commit": "0455422f8b331c3b203b54f96853a9e6b2dbbec6",
+      "role": "data and feature authority"
+    },
+    {
+      "name": "TinyKk",
+      "url": "https://github.com/xulytiengviet/TinyKk.git",
+      "commit": "e02e5404f5de74ae1b9a1e3ed7ec4fdc669de4fe",
+      "role": "LLS teacher"
+    },
+    {
+      "name": "ViNano",
+      "url": "https://github.com/xulytiengviet/ViNano.git",
+      "commit": "e21cab62bd13acd5d6561795c8c8fad6beef3547",
+      "role": "reference architecture"
+    }
+  ],
+  "corpus": {
+    "commit": "3396ce719fcc26e56eb238523d07c8bd0659d2ce",
+    "manifest_sha256": "50a66f01521b5384aae5275b1fb32f87d9b7ea3fd5278d2df4f0a38a2d9a0bf5"
+  },
+  "requires_before_training": [
+    "verified source and splits",
+    "teacher checkpoint and ranker digests",
+    "audited candidate graph provenance",
+    "student architecture/tokenizer fingerprint",
+    "run seed and settings",
+    "held-out independent benchmark"
+  ],
+  "artifacts": {
+    "teacher_checkpoint": null,
+    "ranker_checkpoint": null,
+    "student_checkpoint": null,
+    "distilled_corpus": null
+  },
+  "legacy_architecture_contract": "https://github.com/xulytiengviet/TinyKk/blob/322d3dea0b97df5a0da448cdecf4a9a5ebca7b6c/specs/unified-ecosystem.v1.json"
+}

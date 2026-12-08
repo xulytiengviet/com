@@ -21,3 +21,6 @@ Seed is 40 authored synthetic examples, not linguistic gold. Exact dedup, determ
 
 ## Federation v0.1.1
 See [shared contract](docs/FEDERATION.md) and [machine-readable specification](specs/federation.json). Cơm is data authority, TinyKk LLS, ViNano architecture. Existing database ABI stays unchanged.
+
+### Reproduction of all three components
+See [replication lock](specs/replication.lock.json), [guide](docs/REPLICATION.md), and run `python scripts/replicate.py ../cvnss-reference --fetch` (explicit public clone). Optional `--distill-smoke` requires Torch.
